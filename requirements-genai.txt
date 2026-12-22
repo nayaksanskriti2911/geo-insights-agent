@@ -1,0 +1,6 @@
+# Optional upgrades; the code switches to these automatically when installed
+langgraph>=0.2            # graph.py uses LangGraph's StateGraph instead of the built-in runner
+sentence-transformers>=3  # GEO_EMBEDDER=st -> neural embeddings for the dense retriever
+chromadb>=0.5             # GEO_VECTOR_DB=chroma -> Chroma vector index
+tavily-python>=0.5        # web_search tool (set TAVILY_API_KEY)
+google-genai>=1.0         # Gemini / Vertex AI planner (GEMINI_API_KEY or GOOGLE_GENAI_USE_VERTEXAI)

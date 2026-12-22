@@ -1,0 +1,227 @@
+{
+  "summary": {
+    "questions": 18,
+    "tool_accuracy": 1.0,
+    "answer_accuracy": 1.0
+  },
+  "rows": [
+    {
+      "id": 1,
+      "question": "Which zone had the highest revenue in the last 30 days?",
+      "expected_tool": "zone_summary",
+      "tool": "zone_summary",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "HSR Layout"
+      ],
+      "answer_ok": true,
+      "answer": "HSR Layout has the highest revenue in the last 30 days: Rs 1,123,181 (next: Indiranagar)."
+    },
+    {
+      "id": 2,
+      "question": "Compare zones by energy delivered",
+      "expected_tool": "zone_summary",
+      "tool": "zone_summary",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "Indiranagar"
+      ],
+      "answer_ok": true,
+      "answer": "Indiranagar has the highest energy delivered: 155,670 kWh (next: HSR Layout)."
+    },
+    {
+      "id": 3,
+      "question": "Which zone has the highest utilisation?",
+      "expected_tool": "zone_summary",
+      "tool": "zone_summary",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "Whitefield"
+      ],
+      "answer_ok": true,
+      "answer": "Whitefield has the highest utilisation: 4.2% (next: Electronic City)."
+    },
+    {
+      "id": 4,
+      "question": "Show the top 3 stations in Whitefield",
+      "expected_tool": "top_stations",
+      "tool": "top_stations",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "BLR-0041",
+        "BLR-0035",
+        "BLR-0044"
+      ],
+      "answer_ok": true,
+      "answer": "Top 3 stations in Whitefield by sessions: BLR-0041 (Whitefield, 944 sessions, Rs 690,947); BLR-0035 (Whitefield, 759 sessions, Rs 176,660); BLR-0044 (Whitefield, 747 sessions, Rs 429,890)."
+    },
+    {
+      "id": 5,
+      "question": "Which station earned the most revenue last week?",
+      "expected_tool": "top_stations",
+      "tool": "top_stations",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "BLR-0004"
+      ],
+      "answer_ok": true,
+      "answer": "Top 5 stations by revenue: BLR-0004 (Koramangala, 89 sessions, Rs 68,520); BLR-0041 (Whitefield, 79 sessions, Rs 63,057); BLR-0016 (Indiranagar, 81 sessions, Rs 54,378); BLR-0014 (HSR Layout, 80 sessions, Rs 53,043); BLR-0019 (Indiranagar, 75 sessions, Rs 45,720)."
+    },
+    {
+      "id": 6,
+      "question": "Find the nearest fast chargers to Manyata Tech Park",
+      "expected_tool": "nearest_stations",
+      "tool": "nearest_stations",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "BLR-0090"
+      ],
+      "answer_ok": true,
+      "answer": "Nearest stations to Manyata Tech Park: BLR-0090 1.74 km away (Hebbal, 30.0 kW, 8 chargers); BLR-0079 1.95 km away (Hebbal, 30.0 kW, 2 chargers); BLR-0082 2.43 km away (Hebbal, 60.0 kW, 4 chargers)."
+    },
+    {
+      "id": 7,
+      "question": "Are there any stations close to the airport?",
+      "expected_tool": "nearest_stations",
+      "tool": "nearest_stations",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "BLR-0109"
+      ],
+      "answer_ok": true,
+      "answer": "Nearest stations to Airport: BLR-0109 13.01 km away (Yelahanka, 60.0 kW, 6 chargers); BLR-0112 15.2 km away (Yelahanka, 120.0 kW, 6 chargers); BLR-0117 15.62 km away (Yelahanka, 22.0 kW, 2 chargers)."
+    },
+    {
+      "id": 8,
+      "question": "What are the peak hours in Koramangala?",
+      "expected_tool": "peak_hours",
+      "tool": "peak_hours",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "18:00"
+      ],
+      "answer_ok": true,
+      "answer": "Peak charging hours in Koramangala: 18:00 (8.0%), 17:00 (7.8%), 19:00 (7.5%)."
+    },
+    {
+      "id": 9,
+      "question": "What time of day is busiest across the network?",
+      "expected_tool": "peak_hours",
+      "tool": "peak_hours",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "18:00"
+      ],
+      "answer_ok": true,
+      "answer": "Peak charging hours: 18:00 (8.5%), 19:00 (7.6%), 17:00 (7.6%)."
+    },
+    {
+      "id": 10,
+      "question": "Forecast tomorrow's demand for Hebbal",
+      "expected_tool": "forecast",
+      "tool": "forecast",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "sessions"
+      ],
+      "answer_ok": true,
+      "answer": "Forecast for tomorrow (Hebbal): about 74 sessions."
+    },
+    {
+      "id": 11,
+      "question": "How many sessions should we expect tomorrow across the network?",
+      "expected_tool": "forecast",
+      "tool": "forecast",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "sessions"
+      ],
+      "answer_ok": true,
+      "answer": "Forecast for tomorrow (network): about 638 sessions."
+    },
+    {
+      "id": 12,
+      "question": "What is the idle fee?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "tariff_policy.md > Idle fee"
+      ],
+      "answer_ok": true,
+      "answer": "After charging completes, a vehicle that stays connected for more than 15 minutes is charged an idle fee of Rs 5 per minute, capped at Rs 300 per session. The idle fee exists to keep fast chargers available during peak hours. [source: tariff_policy.md > Idle fee]"
+    },
+    {
+      "id": 13,
+      "question": "A charger has been offline for 20 minutes, what should I do?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "maintenance_runbook.md > Charger offline"
+      ],
+      "answer_ok": true,
+      "answer": "If a charger reports offline for more than 10 minutes: 1) check the network status of the site gateway, 2) trigger a remote reboot from the operations console, 3) if it is still offline after 2 reboots, create a P2 field ticket. Field technicians must reach the site within 4 hours in city zones and 8 hours in outer zones (Yelahanka, Electronic City). [source: maintenance_runbook.md > Charger offline]"
+    },
+    {
+      "id": 14,
+      "question": "How is utilisation defined?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "data_definitions.md > Utilisation"
+      ],
+      "answer_ok": true,
+      "answer": "Utilisation is the share of available charger-minutes in a period during which a vehicle was connected. Charger-minutes available = number of chargers x minutes in the period. [source: data_definitions.md > Utilisation]"
+    },
+    {
+      "id": 15,
+      "question": "Which vehicles can use the 120 kW chargers?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "customer_faq.md > Which vehicles can charge?"
+      ],
+      "answer_ok": true,
+      "answer": "Two-wheelers and three-wheelers can use the 7.4 kW AC chargers. Cars can use AC or DC fast chargers. Electric buses must use the 120 kW depot chargers and need a fleet account. [source: customer_faq.md > Which vehicles can charge?]"
+    },
+    {
+      "id": 16,
+      "question": "When do fleet customers get a discount?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "tariff_policy.md > Fleet accounts"
+      ],
+      "answer_ok": true,
+      "answer": "Fleet customers (cabs, delivery 3W, buses) are invoiced monthly and receive a 10 percent discount on energy charges above 2,000 kWh per month. [source: tariff_policy.md > Fleet accounts]"
+    },
+    {
+      "id": 17,
+      "question": "What are the site requirements for opening a new station?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "siting_guidelines.md > Site requirements"
+      ],
+      "answer_ok": true,
+      "answer": "A new site needs at least 4 parking bays, a 100 kVA power connection for fast chargers, 24x7 access and lighting. Sites within 500 m of a metro station or tech park are preferred. [source: siting_guidelines.md > Site requirements]"
+    },
+    {
+      "id": 18,
+      "question": "How long do refunds take for failed sessions?",
+      "expected_tool": "search_docs",
+      "tool": "search_docs",
+      "tool_ok": true,
+      "expected_in_answer": [
+        "tariff_policy.md > Refunds"
+      ],
+      "answer_ok": true,
+      "answer": "If a session fails within the first 5 minutes because of a charger fault, the customer is refunded in full automatically within 3 working days. Partial sessions are billed only for the energy delivered. [source: tariff_policy.md > Refunds]"
+    }
+  ]
+}

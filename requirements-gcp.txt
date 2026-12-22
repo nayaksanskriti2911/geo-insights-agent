@@ -1,0 +1,4 @@
+# Optional: running on Google Cloud
+apache-beam[gcp]>=2.60
+google-cloud-bigquery>=3.25
+google-genai>=1.0          # Gemini function-calling planner (set GEMINI_API_KEY)

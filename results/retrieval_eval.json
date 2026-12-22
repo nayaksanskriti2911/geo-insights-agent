@@ -1,0 +1,35 @@
+{
+  "n_dev_answerable": 20,
+  "n_test_answerable": 20,
+  "n_test_unanswerable": 3,
+  "rerank_weights": {
+    "fused": 1.0,
+    "heading": 0.3,
+    "coverage": 0.4,
+    "phrase": 0.0
+  },
+  "abstain_threshold": 0.2,
+  "test": {
+    "bm25": {
+      "recall@1": 0.7,
+      "recall@3": 0.95,
+      "mrr@5": 0.818
+    },
+    "dense": {
+      "recall@1": 0.8,
+      "recall@3": 0.95,
+      "mrr@5": 0.858
+    },
+    "hybrid": {
+      "recall@1": 0.8,
+      "recall@3": 0.95,
+      "mrr@5": 0.858
+    },
+    "hybrid_rerank": {
+      "recall@1": 0.8,
+      "recall@3": 0.95,
+      "mrr@5": 0.867
+    }
+  },
+  "test_abstain_accuracy": 0.913
+}

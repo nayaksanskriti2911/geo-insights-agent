@@ -1,0 +1,20 @@
+[
+  {"id": 1, "q": "Which zone had the highest revenue in the last 30 days?", "tool": "zone_summary", "check": "top_zone:revenue_inr:30"},
+  {"id": 2, "q": "Compare zones by energy delivered", "tool": "zone_summary", "check": "top_zone:energy_kwh:"},
+  {"id": 3, "q": "Which zone has the highest utilisation?", "tool": "zone_summary", "check": "top_zone:utilisation_pct:"},
+  {"id": 4, "q": "Show the top 3 stations in Whitefield", "tool": "top_stations", "check": "top_stations:sessions:Whitefield:3:"},
+  {"id": 5, "q": "Which station earned the most revenue last week?", "tool": "top_stations", "check": "top_stations:revenue_inr::1:7"},
+  {"id": 6, "q": "Find the nearest fast chargers to Manyata Tech Park", "tool": "nearest_stations", "check": "nearest:manyata tech park:30"},
+  {"id": 7, "q": "Are there any stations close to the airport?", "tool": "nearest_stations", "check": "nearest:airport:0"},
+  {"id": 8, "q": "What are the peak hours in Koramangala?", "tool": "peak_hours", "check": "peak:Koramangala"},
+  {"id": 9, "q": "What time of day is busiest across the network?", "tool": "peak_hours", "check": "peak:"},
+  {"id": 10, "q": "Forecast tomorrow's demand for Hebbal", "tool": "forecast", "check": "forecast"},
+  {"id": 11, "q": "How many sessions should we expect tomorrow across the network?", "tool": "forecast", "check": "forecast"},
+  {"id": 12, "q": "What is the idle fee?", "tool": "search_docs", "check": "doc:tariff_policy.md > Idle fee"},
+  {"id": 13, "q": "A charger has been offline for 20 minutes, what should I do?", "tool": "search_docs", "check": "doc:maintenance_runbook.md > Charger offline"},
+  {"id": 14, "q": "How is utilisation defined?", "tool": "search_docs", "check": "doc:data_definitions.md > Utilisation"},
+  {"id": 15, "q": "Which vehicles can use the 120 kW chargers?", "tool": "search_docs", "check": "doc:customer_faq.md > Which vehicles can charge?"},
+  {"id": 16, "q": "When do fleet customers get a discount?", "tool": "search_docs", "check": "doc:tariff_policy.md > Fleet accounts"},
+  {"id": 17, "q": "What are the site requirements for opening a new station?", "tool": "search_docs", "check": "doc:siting_guidelines.md > Site requirements"},
+  {"id": 18, "q": "How long do refunds take for failed sessions?", "tool": "search_docs", "check": "doc:tariff_policy.md > Refunds"}
+]
